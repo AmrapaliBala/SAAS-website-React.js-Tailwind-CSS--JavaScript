@@ -1,0 +1,30 @@
+@import "tailwindcss";
+html{
+scroll-behavior:smooth;
+}
+body{
+  background:#020617;
+  color:white;
+}
+.glass{
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.glass-strong{
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(16px);
+}
+
+.text-faded-blue{
+  color:#94a3b8;
+}
+
+.bg-surface{
+  background:#111827;
+}
+
+.bg-highlight{
+  background: linear-gradient(135deg,#7c3aed,#a855f7);
+}
